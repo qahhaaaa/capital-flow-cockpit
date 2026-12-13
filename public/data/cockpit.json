@@ -1,11 +1,11 @@
 {
   "schema": "cockpit/v2",
   "meta": {
-    "generatedAt": "2026-12-12T22:03:09.760Z",
+    "generatedAt": "2026-12-13T09:38:35.948Z",
     "historyPoints": 720
   },
   "regime": "risk_on",
-  "moneyLocation": "偏链上现货(承接型资金)",
+  "moneyLocation": "偏 CEX 合约(投机/杠杆主导)",
   "layers": {
     "macro": {
       "layer": "macro",
@@ -39,7 +39,7 @@
     },
     "launchpad": {
       "layer": "launchpad",
-      "direction": "flat",
+      "direction": "cooling",
       "strength": null,
       "confidence": "high",
       "components": [
@@ -47,11 +47,11 @@
           "launchpad": "pumpfun",
           "label": "pump.fun",
           "chain": "solana",
-          "revenue24h": 795681,
-          "revenue7d": 5416522,
-          "revenueAllTime": 1223184111,
-          "share": 97.2,
-          "momentum": 0.028,
+          "revenue24h": 784074,
+          "revenue7d": 5542035,
+          "revenueAllTime": 1223968185,
+          "share": 97.6,
+          "momentum": -0.01,
           "direction": "flat",
           "strength": null,
           "dataQuality": "ok"
@@ -60,24 +60,24 @@
           "launchpad": "letsbonk",
           "label": "LetsBonk/BONK.fun",
           "chain": "solana",
-          "revenue24h": 19060,
-          "revenue7d": 135131,
-          "revenueAllTime": 47221356,
-          "share": 2.3,
-          "momentum": -0.013,
-          "direction": "flat",
-          "strength": null,
+          "revenue24h": 16386,
+          "revenue7d": 135830,
+          "revenueAllTime": 47238653,
+          "share": 2,
+          "momentum": -0.156,
+          "direction": "cooling",
+          "strength": 16,
           "dataQuality": "ok"
         },
         {
           "launchpad": "believe",
           "label": "Believe",
           "chain": "solana",
-          "revenue24h": 0.01,
-          "revenue7d": 1456.01,
-          "revenueAllTime": 32731025.970000017,
+          "revenue24h": 2.42,
+          "revenue7d": 1457.98,
+          "revenueAllTime": 32731028.39000002,
           "share": 0,
-          "momentum": -1,
+          "momentum": -0.988,
           "direction": "flat",
           "strength": null,
           "dataQuality": "ok"
@@ -99,11 +99,11 @@
           "launchpad": "fourmeme",
           "label": "four.meme",
           "chain": "bsc",
-          "revenue24h": 3546,
-          "revenue7d": 45299,
-          "revenueAllTime": 98219290,
+          "revenue24h": 3210,
+          "revenue7d": 46595,
+          "revenueAllTime": 98222852,
           "share": 0.4,
-          "momentum": -0.452,
+          "momentum": -0.518,
           "direction": "flat",
           "strength": null,
           "dataQuality": "ok"
@@ -112,51 +112,47 @@
       "byChain": [
         {
           "chain": "solana",
-          "revenue24h": 814741,
+          "revenue24h": 800463,
           "share": 99.6
         },
         {
           "chain": "bsc",
-          "revenue24h": 3546,
+          "revenue24h": 3210,
           "share": 0.4
         }
       ],
       "topLaunchpad": {
         "launchpad": "pumpfun",
         "label": "pump.fun",
-        "revenue24h": 795681,
-        "share": 97.2
+        "revenue24h": 784074,
+        "share": 97.6
       },
-      "totalRevenue24h": 818287,
+      "totalRevenue24h": 803673,
       "rotationEdges": [],
       "drivers": [
-        "龙头 pump.fun(97.2% 份额)"
+        "龙头 pump.fun(97.6% 份额)"
       ],
       "dataQuality": "ok"
     },
     "chain": {
       "layer": "chain",
-      "direction": "rotating",
-      "strength": 23,
+      "direction": "stable",
+      "strength": 25,
       "confidence": "high",
       "components": [
         {
           "chain": "solana",
           "label": "SOL",
-          "shareNow": 4.6167,
-          "shareDeltaPp": -0.0025,
-          "direction": "inflow",
-          "strength": 26,
+          "shareNow": 4.6114,
+          "shareDeltaPp": -0.0053,
+          "direction": "flat",
+          "strength": 0,
           "inflection": null,
           "dataQuality": "ok",
-          "dexVolChange1dPct": 0.12,
-          "dexVol24hUsd": 1107680175.98,
-          "dexVolChange7dPct": -53,
+          "dexVolChange1dPct": -19.81,
+          "dexVol24hUsd": 888286320.38,
+          "dexVolChange7dPct": -60.16,
           "dexVolSeries14d": [
-            {
-              "t": 1795910400,
-              "v": 956864716.1600001
-            },
             {
               "t": 1795996800,
               "v": 1238905986.74
@@ -207,69 +203,69 @@
             },
             {
               "t": 1797033600,
-              "v": 998910737.0300001
+              "v": 370753160.38000005
+            },
+            {
+              "t": 1797120000,
+              "v": 362332390.40000004
             }
           ],
           "dexVolChange7dRawPct": null,
           "dexVolChange7dUntrusted": false,
           "dexVolChange7dNote": null,
-          "feesMomentum": 3.981,
+          "feesMomentum": 4.058,
           "feeSpike": null,
-          "accel6h": -0.0031,
-          "accel1h": -0.2117,
-          "pxMom6h": 55.148,
-          "fastScore": 0.2635,
-          "midScore": 0.4,
+          "accel6h": -0.3943,
+          "accel1h": 0.0628,
+          "pxMom6h": 1.827,
+          "fastScore": -0.208,
+          "midScore": 0.2811,
           "slowScore": 0,
-          "compositeScore": 0.2586,
-          "flowType": "trading",
+          "compositeScore": 0.0048,
+          "flowType": null,
           "persistence": {
-            "label": "闪现(日内)",
-            "hours": 1,
-            "momentum": "building",
-            "breadth": 1,
+            "label": "无显著流向",
+            "hours": 0,
+            "momentum": "flat",
+            "breadth": 0,
             "slowFollow": false,
-            "dataQuality": "ok"
+            "dataQuality": "partial"
           },
-          "topPoolsVol24hUsd": 337755510,
-          "topPoolsLiqUsd": 14400423,
-          "topPoolsTurnover": 23.45,
+          "topPoolsVol24hUsd": 274854976,
+          "topPoolsLiqUsd": 15678237,
+          "topPoolsTurnover": 17.53,
           "topPools": [
             {
               "name": "SOL / USDC",
-              "vol24hUsd": 40666124,
-              "liqUsd": 14238608
+              "vol24hUsd": 36528024,
+              "liqUsd": 14266691
             },
             {
-              "name": "CALYPSO / SOL",
-              "vol24hUsd": 25391807,
+              "name": "SirCat / SOL",
+              "vol24hUsd": 18635222,
               "liqUsd": 0
             },
             {
-              "name": "PREDICT / SOL",
-              "vol24hUsd": 21717016,
-              "liqUsd": 0
+              "name": "UOF / SOL",
+              "vol24hUsd": 18119272,
+              "liqUsd": 121
             }
           ],
-          "tvlUsd": 4037511808
+          "tvlUsd": 4061289104
         },
         {
           "chain": "base",
           "label": "Base",
-          "shareNow": 1.749,
-          "shareDeltaPp": 0.0003,
-          "direction": "outflow",
-          "strength": 20,
+          "shareNow": 1.7462,
+          "shareDeltaPp": -0.0028,
+          "direction": "flat",
+          "strength": 1,
           "inflection": null,
           "dataQuality": "ok",
-          "dexVolChange1dPct": -9.44,
-          "dexVol24hUsd": 889169201.93,
-          "dexVolChange7dPct": -55.45,
+          "dexVolChange1dPct": -38.5,
+          "dexVol24hUsd": 546874397.45,
+          "dexVolChange7dPct": -73.59,
           "dexVolSeries14d": [
-            {
-              "t": 1795910400,
-              "v": 860666332.5600001
-            },
             {
               "t": 1795996800,
               "v": 1060923500.67
@@ -320,53 +316,53 @@
             },
             {
               "t": 1797033600,
-              "v": 595691458.02
+              "v": 546874397.45
+            },
+            {
+              "t": 1797120000,
+              "v": 577195281.6600001
             }
           ],
           "dexVolChange7dRawPct": null,
           "dexVolChange7dUntrusted": false,
           "dexVolChange7dNote": null,
-          "feesMomentum": -0.383,
+          "feesMomentum": -0.193,
           "feeSpike": null,
-          "accel6h": -0.4624,
-          "accel1h": -0.3042,
-          "pxMom6h": -0.011,
-          "fastScore": -0.2765,
-          "midScore": -0.2098,
+          "accel6h": 0.3283,
+          "accel1h": 0.1048,
+          "pxMom6h": 1.116,
+          "fastScore": 0.2118,
+          "midScore": -0.3082,
           "slowScore": 0,
-          "compositeScore": -0.1979,
+          "compositeScore": -0.0125,
           "flowType": null,
           "persistence": {
-            "label": "持续(1-3d)",
-            "hours": 1,
-            "momentum": "building",
-            "breadth": 4,
+            "label": "无显著流向",
+            "hours": 0,
+            "momentum": "flat",
+            "breadth": 0,
             "slowFollow": false,
-            "dataQuality": "ok"
+            "dataQuality": "partial"
           },
           "topPoolsVol24hUsd": null,
           "topPoolsLiqUsd": null,
           "topPoolsTurnover": null,
           "topPools": [],
-          "tvlUsd": 3861712698
+          "tvlUsd": 3894231523
         },
         {
           "chain": "ethereum",
           "label": "ETH 主网",
-          "shareNow": 46.2309,
-          "shareDeltaPp": 0.0061,
-          "direction": "outflow",
-          "strength": 5,
+          "shareNow": 46.1647,
+          "shareDeltaPp": -0.0662,
+          "direction": "flat",
+          "strength": 2,
           "inflection": null,
           "dataQuality": "ok",
-          "dexVolChange1dPct": -4.36,
-          "dexVol24hUsd": 1284453901.76,
-          "dexVolChange7dPct": -66.21,
+          "dexVolChange1dPct": -50.1,
+          "dexVol24hUsd": 640949093.08,
+          "dexVolChange7dPct": -86.7,
           "dexVolSeries14d": [
-            {
-              "t": 1795910400,
-              "v": 830591049.96
-            },
             {
               "t": 1795996800,
               "v": 1357993468.56
@@ -417,53 +413,69 @@
             },
             {
               "t": 1797033600,
-              "v": 787393076.72
+              "v": 640949093.08
+            },
+            {
+              "t": 1797120000,
+              "v": 599375286.26
             }
           ],
           "dexVolChange7dRawPct": null,
           "dexVolChange7dUntrusted": false,
           "dexVolChange7dNote": null,
-          "feesMomentum": -0.16,
+          "feesMomentum": -0.095,
           "feeSpike": null,
-          "accel6h": 0.0092,
-          "accel1h": -0.1669,
-          "pxMom6h": -5.955,
-          "fastScore": -0.0486,
-          "midScore": -0.0902,
-          "slowScore": 0,
-          "compositeScore": -0.0534,
+          "accel6h": 0.4274,
+          "accel1h": -0.3709,
+          "pxMom6h": 62.257,
+          "fastScore": 0.5378,
+          "midScore": -0.3386,
+          "slowScore": -0.727,
+          "compositeScore": -0.0219,
           "flowType": null,
           "persistence": {
-            "label": "持续(1-3d)",
-            "hours": 1,
-            "momentum": "building",
-            "breadth": 3,
+            "label": "无显著流向",
+            "hours": 0,
+            "momentum": "flat",
+            "breadth": 0,
             "slowFollow": false,
-            "dataQuality": "ok"
+            "dataQuality": "partial"
           },
-          "topPoolsVol24hUsd": null,
-          "topPoolsLiqUsd": null,
-          "topPoolsTurnover": null,
-          "topPools": [],
-          "tvlUsd": 32287669441
+          "topPoolsVol24hUsd": 319539864,
+          "topPoolsLiqUsd": 2451876115,
+          "topPoolsTurnover": 0.13,
+          "topPools": [
+            {
+              "name": "USDT / USDS",
+              "vol24hUsd": 73238673,
+              "liqUsd": 49880913
+            },
+            {
+              "name": "USDC / USDT",
+              "vol24hUsd": 20660554,
+              "liqUsd": 4080484
+            },
+            {
+              "name": "€EURX / €10",
+              "vol24hUsd": 19690041,
+              "liqUsd": 1986970415
+            }
+          ],
+          "tvlUsd": 32506778210
         },
         {
           "chain": "bsc",
           "label": "BSC",
-          "shareNow": 4.6741,
-          "shareDeltaPp": -0.0009,
+          "shareNow": 4.6676,
+          "shareDeltaPp": -0.0065,
           "direction": "flat",
-          "strength": 4,
+          "strength": 0,
           "inflection": null,
           "dataQuality": "ok",
-          "dexVolChange1dPct": 21.21,
-          "dexVol24hUsd": 745469060,
-          "dexVolChange7dPct": -46.34,
+          "dexVolChange1dPct": -37.12,
+          "dexVol24hUsd": 468786559.1999999,
+          "dexVolChange7dPct": -61.24,
           "dexVolSeries14d": [
-            {
-              "t": 1795910400,
-              "v": 707270132.49
-            },
             {
               "t": 1795996800,
               "v": 897238279.9300001
@@ -514,21 +526,25 @@
             },
             {
               "t": 1797033600,
-              "v": 647787815.4599999
+              "v": 468786559.1999999
+            },
+            {
+              "t": 1797120000,
+              "v": 465844855.27
             }
           ],
           "dexVolChange7dRawPct": null,
           "dexVolChange7dUntrusted": false,
           "dexVolChange7dNote": null,
-          "feesMomentum": 0.187,
+          "feesMomentum": 0.706,
           "feeSpike": null,
-          "accel6h": -0.394,
-          "accel1h": -0.2772,
-          "pxMom6h": -0.721,
-          "fastScore": -0.2412,
-          "midScore": 0.2021,
+          "accel6h": 0.2514,
+          "accel1h": -0.0943,
+          "pxMom6h": -15.581,
+          "fastScore": -0.0547,
+          "midScore": 0.0597,
           "slowScore": 0,
-          "compositeScore": -0.0378,
+          "compositeScore": -0.0037,
           "flowType": null,
           "persistence": {
             "label": "无显著流向",
@@ -538,9 +554,9 @@
             "slowFollow": false,
             "dataQuality": "partial"
           },
-          "topPoolsVol24hUsd": 576353099,
-          "topPoolsLiqUsd": 33925890,
-          "topPoolsTurnover": 16.99,
+          "topPoolsVol24hUsd": 654336755,
+          "topPoolsLiqUsd": 40204495,
+          "topPoolsTurnover": 16.28,
           "topPools": [
             {
               "name": "我羊你啊 / USDT",
@@ -548,35 +564,31 @@
               "liqUsd": 0
             },
             {
-              "name": "CALYPSO / USDT",
-              "vol24hUsd": 93298859,
+              "name": "BEAT / USDT",
+              "vol24hUsd": 105063339,
               "liqUsd": 0
             },
             {
-              "name": "quq / USDT 0.01%",
-              "vol24hUsd": 53490997,
-              "liqUsd": 968833
+              "name": "CHEWNALD / USDT",
+              "vol24hUsd": 71898036,
+              "liqUsd": 951381
             }
           ],
-          "tvlUsd": 3642853615
+          "tvlUsd": 3674655012
         },
         {
           "chain": "robinhood",
           "label": "Robinhood",
-          "shareNow": 0.3328,
-          "shareDeltaPp": -0.0005,
-          "direction": "flat",
-          "strength": 4,
+          "shareNow": 0.3325,
+          "shareDeltaPp": -0.0003,
+          "direction": "outflow",
+          "strength": 25,
           "inflection": null,
           "dataQuality": "ok",
-          "dexVolChange1dPct": -2.95,
-          "dexVol24hUsd": 300384846.37,
-          "dexVolChange7dPct": -47.81,
+          "dexVolChange1dPct": -44.08,
+          "dexVol24hUsd": 167961700.05,
+          "dexVolChange7dPct": -48.72,
           "dexVolSeries14d": [
-            {
-              "t": 1795910400,
-              "v": 368512605.65
-            },
             {
               "t": 1795996800,
               "v": 560924716.6700001
@@ -627,60 +639,44 @@
             },
             {
               "t": 1797033600,
-              "v": 194020858.88000003
+              "v": 167961700.05
+            },
+            {
+              "t": 1797120000,
+              "v": 159375463.93
             }
           ],
           "dexVolChange7dRawPct": null,
           "dexVolChange7dUntrusted": false,
           "dexVolChange7dNote": null,
-          "feesMomentum": -0.148,
+          "feesMomentum": -0.306,
           "feeSpike": null,
           "accel6h": null,
           "accel1h": null,
           "pxMom6h": null,
           "fastScore": null,
-          "midScore": -0.0592,
+          "midScore": -0.3869,
           "slowScore": 0,
-          "compositeScore": -0.0377,
+          "compositeScore": -0.2462,
           "flowType": null,
           "persistence": {
-            "label": "无显著流向",
-            "hours": 0,
-            "momentum": "flat",
-            "breadth": 0,
+            "label": "持续(1-3d)",
+            "hours": 4,
+            "momentum": "building",
+            "breadth": 2,
             "slowFollow": false,
-            "dataQuality": "partial"
+            "dataQuality": "ok"
           },
           "topPoolsVol24hUsd": null,
           "topPoolsLiqUsd": null,
           "topPoolsTurnover": null,
           "topPools": [],
-          "tvlUsd": 947972696
+          "tvlUsd": 948761292
         }
       ],
-      "rotationEdges": [
-        {
-          "from": "base",
-          "to": "solana",
-          "type": "chain",
-          "strength": 23,
-          "confidence": "high",
-          "stage": "confirmed",
-          "slowFollow": false,
-          "flowType": "trading",
-          "feeSpike": null,
-          "persistence": {
-            "label": "闪现(日内)",
-            "hours": 1,
-            "momentum": "building",
-            "breadth": 1,
-            "slowFollow": false,
-            "dataQuality": "ok"
-          }
-        }
-      ],
+      "rotationEdges": [],
       "drivers": [
-        "Base → SOL 资金轮动(已确认)"
+        "多链无显著资金轮动"
       ],
       "dataQuality": "ok"
     },
@@ -693,240 +689,240 @@
       "components": [
         {
           "sector": "CEX",
-          "tvl": 191160580984,
-          "change7dPct": 7.92,
-          "change1dPct": 1.53,
+          "tvl": 192938937528,
+          "change7dPct": 7.4,
+          "change1dPct": 1.38,
           "direction": "rotate_in",
-          "strength": 37.5,
+          "strength": 50,
           "protocolCount": 78,
           "topProtocols": [
             {
               "name": "Binance CEX",
-              "tvl": 97700577944,
-              "change7dPct": 5.11,
-              "change1dPct": 1.31
+              "tvl": 98553264667,
+              "change7dPct": 4.75,
+              "change1dPct": 1.15
             },
             {
               "name": "OKX",
-              "tvl": 24743733116,
-              "change7dPct": 8.08,
-              "change1dPct": 1.16
+              "tvl": 25019949481,
+              "change7dPct": 8.43,
+              "change1dPct": 1.51
             },
             {
               "name": "Bybit",
-              "tvl": 12565444590,
-              "change7dPct": 7.47,
-              "change1dPct": 0.92
+              "tvl": 12690407519,
+              "change7dPct": 6.37,
+              "change1dPct": 1.11
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Lending",
-          "tvl": 38813093787,
-          "change7dPct": 6.62,
-          "change1dPct": 1.23,
+          "tvl": 39186701593,
+          "change7dPct": 5.87,
+          "change1dPct": 1.38,
           "direction": "rotate_in",
-          "strength": 12.5,
+          "strength": 37.5,
           "protocolCount": 487,
           "topProtocols": [
             {
               "name": "Aave V3",
-              "tvl": 12552227101,
-              "change7dPct": 2.33,
-              "change1dPct": 1.32
+              "tvl": 12706540513,
+              "change7dPct": 1.7,
+              "change1dPct": 1.58
             },
             {
               "name": "Morpho Blue",
-              "tvl": 8455667325,
-              "change7dPct": 8.34,
-              "change1dPct": 0.64
+              "tvl": 8516886027,
+              "change7dPct": 8.28,
+              "change1dPct": 0.96
             },
             {
               "name": "SparkLend",
-              "tvl": 2708644511,
-              "change7dPct": 10.28,
-              "change1dPct": 1.71
+              "tvl": 2748408756,
+              "change7dPct": 6.4,
+              "change1dPct": 1.74
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Bridge",
-          "tvl": 37099137505,
-          "change7dPct": 3816728.31,
-          "change1dPct": 1.34,
+          "tvl": 37378048988,
+          "change7dPct": 3795391.42,
+          "change1dPct": 2.56,
           "direction": "rotate_in",
           "strength": 100,
-          "protocolCount": 141,
+          "protocolCount": 140,
           "topProtocols": [
             {
               "name": "LayerZero V2",
-              "tvl": 6934726350,
-              "change7dPct": 2.37,
-              "change1dPct": 0.32
+              "tvl": 6944911335,
+              "change7dPct": 2.21,
+              "change1dPct": -0.14
             },
             {
               "name": "WBTC",
-              "tvl": 5634548454,
-              "change7dPct": 10.31,
-              "change1dPct": 2.73
+              "tvl": 5724491015,
+              "change7dPct": 11.42,
+              "change1dPct": 12.65
             },
             {
               "name": "Hyperliquid Bridge",
-              "tvl": 5462180129,
-              "change7dPct": -1.34,
-              "change1dPct": 0.24
+              "tvl": 5459783964,
+              "change7dPct": -1.41,
+              "change1dPct": 0.18
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Liquid Staking",
-          "tvl": 32952221916,
-          "change7dPct": 8.24,
-          "change1dPct": 1.38,
+          "tvl": 33491652392,
+          "change7dPct": 5.07,
+          "change1dPct": 1.75,
           "direction": "rotate_in",
-          "strength": 50,
-          "protocolCount": 246,
+          "strength": 25,
+          "protocolCount": 245,
           "topProtocols": [
             {
               "name": "Lido Liquid Staking",
-              "tvl": 14125277788,
-              "change7dPct": 9.75,
-              "change1dPct": 1.21
+              "tvl": 14412480594,
+              "change7dPct": 6.74,
+              "change1dPct": 2.12
             },
             {
               "name": "Binance staked ETH",
-              "tvl": 5693169247,
-              "change7dPct": 11.08,
-              "change1dPct": 1.29
+              "tvl": 5787076039,
+              "change7dPct": 6.97,
+              "change1dPct": 1.99
             },
             {
               "name": "ether.fi Stake",
-              "tvl": 2836262725,
-              "change7dPct": 11.54,
-              "change1dPct": 1.61
+              "tvl": 2884296377,
+              "change7dPct": 5.72,
+              "change1dPct": 2
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Dexs",
-          "tvl": 9570813512,
-          "change7dPct": 6.73,
-          "change1dPct": 1.04,
+          "tvl": 9934670713,
+          "change7dPct": 10.74,
+          "change1dPct": 6.8,
           "direction": "rotate_in",
-          "strength": 25,
-          "protocolCount": 1673,
+          "strength": 62.5,
+          "protocolCount": 1669,
           "topProtocols": [
             {
               "name": "Uniswap V3",
-              "tvl": 1071059776,
-              "change7dPct": 6.83,
-              "change1dPct": 2.1
+              "tvl": 1084388732,
+              "change7dPct": 4.29,
+              "change1dPct": 1.78
             },
             {
               "name": "PancakeSwap AMM",
-              "tvl": 1036733497,
-              "change7dPct": 4.37,
-              "change1dPct": 0.88
+              "tvl": 1046479014,
+              "change7dPct": 2.8,
+              "change1dPct": 1.05
             },
             {
               "name": "Uniswap V4",
-              "tvl": 961118343,
-              "change7dPct": 10.93,
-              "change1dPct": 0.96
+              "tvl": 964602014,
+              "change7dPct": 11.33,
+              "change1dPct": 1
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Canonical Bridge",
-          "tvl": 8973021161,
-          "change7dPct": 331798.67,
-          "change1dPct": 0.42,
+          "tvl": 9128093020,
+          "change7dPct": 344101.51,
+          "change1dPct": 1.5,
           "direction": "rotate_in",
           "strength": 87.5,
           "protocolCount": 79,
           "topProtocols": [
             {
               "name": "Arbitrum Bridge",
-              "tvl": 2419967724,
-              "change7dPct": 8.13,
-              "change1dPct": 0.5
+              "tvl": 2452317018,
+              "change7dPct": 5.15,
+              "change1dPct": 1.24
             },
             {
               "name": "Base Bridge",
-              "tvl": 2094745724,
-              "change7dPct": 3.77,
-              "change1dPct": 1.45
+              "tvl": 2168313446,
+              "change7dPct": 2.4,
+              "change1dPct": 4.06
             },
             {
               "name": "Polygon Bridge",
-              "tvl": 1941420167,
-              "change7dPct": 1.35,
-              "change1dPct": 0.47
+              "tvl": 1950423023,
+              "change7dPct": 1.2,
+              "change1dPct": 0.68
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Staking Pool",
-          "tvl": 8761113151,
-          "change7dPct": 11.15,
-          "change1dPct": 2.29,
+          "tvl": 8899355837,
+          "change7dPct": 4.89,
+          "change1dPct": 2.17,
           "direction": "rotate_in",
-          "strength": 62.5,
+          "strength": 12.5,
           "protocolCount": 29,
           "topProtocols": [
             {
               "name": "SSV Network",
-              "tvl": 7421588162,
-              "change7dPct": 10.93,
-              "change1dPct": 2.37
+              "tvl": 7539955834,
+              "change7dPct": 4.23,
+              "change1dPct": 2.25
             },
             {
               "name": "Obol",
-              "tvl": 985936567,
-              "change7dPct": 18.63,
-              "change1dPct": 2.36
+              "tvl": 1007777870,
+              "change7dPct": 13.51,
+              "change1dPct": 3.04
             },
             {
               "name": "Marinade Native",
-              "tvl": 144591928,
-              "change7dPct": 0.89,
-              "change1dPct": 2.65
+              "tvl": 141198526,
+              "change7dPct": -5.09,
+              "change1dPct": -2.89
             }
           ],
           "dataQuality": "ok"
         },
         {
           "sector": "Risk Curators",
-          "tvl": 8241406604,
-          "change7dPct": 1474.85,
-          "change1dPct": -0.09,
+          "tvl": 8254185744,
+          "change7dPct": 1472.94,
+          "change1dPct": 0.63,
           "direction": "rotate_in",
           "strength": 75,
           "protocolCount": 100,
           "topProtocols": [
             {
               "name": "Sentora Curator",
-              "tvl": 2569364856,
-              "change7dPct": 4.09,
-              "change1dPct": 0.65
+              "tvl": 2574707292,
+              "change7dPct": 4.14,
+              "change1dPct": 0.41
             },
             {
               "name": "Steakhouse Financial",
-              "tvl": 2167860891,
-              "change7dPct": 0.91,
-              "change1dPct": -2.95
+              "tvl": 2156505913,
+              "change7dPct": 1.51,
+              "change1dPct": -0.18
             },
             {
               "name": "Gauntlet",
-              "tvl": 1327092139,
-              "change7dPct": 4.07,
-              "change1dPct": 0.72
+              "tvl": 1336156541,
+              "change7dPct": 4.12,
+              "change1dPct": 0.9
             }
           ],
           "dataQuality": "ok"
@@ -939,84 +935,84 @@
       "mindshare": {
         "trendingCoins": [
           {
+            "symbol": "PENGU",
+            "name": "Pudgy Penguins",
+            "marketCapRank": 138,
+            "change24hPct": 2
+          },
+          {
             "symbol": "BTC",
             "name": "Bitcoin",
             "marketCapRank": 1,
-            "change24hPct": 3
+            "change24hPct": 1
           },
           {
             "symbol": "PONS",
             "name": "Pons",
-            "marketCapRank": 229,
-            "change24hPct": 26
+            "marketCapRank": 224,
+            "change24hPct": 12
           },
           {
-            "symbol": "PENGU",
-            "name": "Pudgy Penguins",
-            "marketCapRank": 139,
-            "change24hPct": -1
-          },
-          {
-            "symbol": "LIT",
-            "name": "Lighter",
-            "marketCapRank": 94,
-            "change24hPct": 6
+            "symbol": "AT",
+            "name": "Apro",
+            "marketCapRank": 667,
+            "change24hPct": -55
           },
           {
             "symbol": "BTW",
             "name": "Bitway",
-            "marketCapRank": 24,
-            "change24hPct": 5
+            "marketCapRank": 25,
+            "change24hPct": 10
           },
           {
             "symbol": "HYPE",
             "name": "Hyperliquid",
             "marketCapRank": 10,
-            "change24hPct": 0
+            "change24hPct": 1
           },
           {
             "symbol": "KAS",
             "name": "Kaspa",
-            "marketCapRank": 83,
-            "change24hPct": -4
-          },
-          {
-            "symbol": "AAVE",
-            "name": "Aave",
-            "marketCapRank": 52,
+            "marketCapRank": 79,
             "change24hPct": 4
           },
           {
-            "symbol": "SUI",
-            "name": "Sui",
-            "marketCapRank": 33,
-            "change24hPct": 1
+            "symbol": "QNT",
+            "name": "Quant",
+            "marketCapRank": 45,
+            "change24hPct": 6
           },
           {
-            "symbol": "ENA",
-            "name": "Ethena",
-            "marketCapRank": 53,
-            "change24hPct": 1
+            "symbol": "FIGHT",
+            "name": "FIGHT",
+            "marketCapRank": 282,
+            "change24hPct": 24
+          },
+          {
+            "symbol": "PEPE",
+            "name": "Pepe",
+            "marketCapRank": 49,
+            "change24hPct": 0
           }
         ],
         "trendingCategories": [
           {
-            "name": "Murad Picks"
+            "name": "Binance Buildkey TGE"
           },
           {
-            "name": "Index Coop Defi Index"
+            "name": "Fan Token"
           },
           {
-            "name": "Stablecoin Issuer"
+            "name": "Pons Launchpad"
           },
           {
-            "name": "Wallets"
+            "name": "Sports"
           },
           {
-            "name": "Lending/Borrowing Protocols"
+            "name": "Directed Acyclic Graph (DAG)"
           },
           {
-            "name": "Perpetuals"
+            "name": "Yield Farming"
           }
         ],
         "source": "coingecko-trending",
@@ -1026,68 +1022,48 @@
     },
     "dexCex": {
       "layer": "dexCex",
-      "direction": "to_spot",
-      "strength": 0,
+      "direction": "to_perp",
+      "strength": 3,
       "confidence": "high",
       "crowding": "normal",
-      "perpSpotRatio": 18.2,
+      "perpSpotRatio": 16.2,
       "components": [
         {
           "symbol": "BTC",
-          "funding": -0.0000275898082752,
-          "perpSpot": 14.83
+          "funding": 0.0000121596153097,
+          "perpSpot": 16.9
         },
         {
           "symbol": "ETH",
-          "funding": -0.0000355265948741,
-          "perpSpot": 37.95
+          "funding": -0.0000131710638275,
+          "perpSpot": 15.97
         },
         {
           "symbol": "SOL",
-          "funding": 0.0000254934410846,
-          "perpSpot": 12.28
+          "funding": 0.0000467551229124,
+          "perpSpot": 12.45
         },
         {
           "symbol": "BNB",
-          "funding": 0.0000237399836594,
-          "perpSpot": 5.99
+          "funding": 0.0000673927287991,
+          "perpSpot": 5.69
         }
       ],
       "rotationEdges": [],
       "drivers": [
-        "资金偏现货"
+        "资金偏合约"
       ],
       "dataQuality": "ok"
     }
   },
   "flowState": {
     "regime": "risk_on",
-    "moneyLocation": "偏链上现货(承接型资金)",
-    "rotationEdges": [
-      {
-        "from": "base",
-        "to": "solana",
-        "type": "chain",
-        "strength": 23,
-        "confidence": "high",
-        "stage": "confirmed",
-        "slowFollow": false,
-        "flowType": "trading",
-        "feeSpike": null,
-        "persistence": {
-          "label": "闪现(日内)",
-          "hours": 1,
-          "momentum": "building",
-          "breadth": 1,
-          "slowFollow": false,
-          "dataQuality": "ok"
-        }
-      }
-    ],
+    "moneyLocation": "偏 CEX 合约(投机/杠杆主导)",
+    "rotationEdges": [],
     "agreement": {
-      "bullish": 2,
-      "bearish": 0,
-      "net": "aligned_up"
+      "bullish": 1,
+      "bearish": 2,
+      "net": "aligned_down"
     },
     "confidence": "high"
   },
@@ -1095,151 +1071,73 @@
     {
       "target": "PUNCH",
       "type": "onchain_spot",
-      "conviction": 6,
+      "conviction": 0,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
         {
-          "layer": "chain",
-          "reason": "SOL 链上资金净流入",
-          "pts": 0.078
-        },
-        {
           "layer": "链活动热度",
           "reason": "SOL 协议收入动量升温",
-          "pts": 0.042
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
+          "pts": 0.044
         }
       ],
-      "headwindLayers": [],
-      "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:chain/链活动热度/dexCex",
+      "headwindLayers": [
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
+      "riskFlags": [
+        "流动性薄(<$30万)，出场滑点风险"
+      ],
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex · 风险:1 项",
       "chainTag": "solana",
       "metrics": {
-        "priceUsd": 0.002182740927865871,
-        "px5mPct": -1.471,
-        "px1hPct": -6.557,
-        "px6hPct": -18.961,
-        "px24hPct": -21.803,
-        "vol6hUsd": 497571.978035233,
-        "vol24hUsd": 2399403.38690461,
-        "liqUsd": 324175.6757,
-        "buys24h": 14600,
-        "sells24h": 11226,
-        "fdvUsd": 2182041.3630637,
-        "marketCapUsd": 2182042.77317812,
+        "priceUsd": 0.0017956510209001498,
+        "px5mPct": 0.33,
+        "px1hPct": -8.196,
+        "px6hPct": -20.401,
+        "px24hPct": -24.404,
+        "vol6hUsd": 317861.591703026,
+        "vol24hUsd": 1514109.32024164,
+        "liqUsd": 294870.6168,
+        "buys24h": 9477,
+        "sells24h": 6900,
+        "fdvUsd": 1796775.39790815,
+        "marketCapUsd": 1796775.40467069,
         "ca": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": 7.9,
-          "pts": 7.9,
-          "detail": "层信号 rawT=0.12、rawH=0，宏观系数 1.1，按 60% 计入。"
+          "score": 2.5,
+          "pts": 2.5,
+          "detail": "层信号 rawT=0.044、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": -0.714,
-          "pts": -14.3,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-21.8%、px6hPct=-18.96%、px1hPct=-6.56%，合成 -17.9%。"
+          "score": -0.761,
+          "pts": -15.2,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-24.4%、px6hPct=-20.4%、px1hPct=-8.2%，合成 -19.96%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": 0.261,
-          "pts": 2.6,
-          "detail": "24h 买卖笔数 14600/11226，失衡度 +0.131。"
+          "score": 0.315,
+          "pts": 3.1,
+          "detail": "24h 买卖笔数 9477/6900，失衡度 +0.157。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
           "score": 1,
           "pts": 10,
-          "detail": "24h 成交额 2399403 美元、流动性 324176 美元，换手 7.4x(甜区 2~15x,过高按赌场池衰减)。"
-        }
-      ],
-      "dataQuality": "ok"
-    },
-    {
-      "target": "PONKE",
-      "type": "onchain_spot",
-      "conviction": 2,
-      "tier": "flat",
-      "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "SOL 链上资金净流入",
-          "pts": 0.078
-        },
-        {
-          "layer": "链活动热度",
-          "reason": "SOL 协议收入动量升温",
-          "pts": 0.042
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
-      "headwindLayers": [],
-      "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:chain/链活动热度/dexCex",
-      "chainTag": "solana",
-      "metrics": {
-        "priceUsd": 0.012905208393486862,
-        "px5mPct": 0.005,
-        "px1hPct": -0.154,
-        "px6hPct": -4.177,
-        "px24hPct": -25.273,
-        "vol6hUsd": 40827.0976312703,
-        "vol24hUsd": 606255.274406388,
-        "liqUsd": 843919.029,
-        "buys24h": 4476,
-        "sells24h": 2898,
-        "fdvUsd": 7169056.57837791,
-        "marketCapUsd": 7169056.57837791,
-        "ca": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-        "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
-      },
-      "factors": [
-        {
-          "key": "layers",
-          "label": "五层信号",
-          "score": 7.9,
-          "pts": 7.9,
-          "detail": "层信号 rawT=0.12、rawH=0，宏观系数 1.1，按 60% 计入。"
-        },
-        {
-          "key": "momentum",
-          "label": "标的动量",
-          "score": -0.602,
-          "pts": -12,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-25.27%、px6hPct=-4.18%、px1hPct=-0.15%，合成 -13.92%。"
-        },
-        {
-          "key": "flow",
-          "label": "买卖失衡",
-          "score": 0.428,
-          "pts": 4.3,
-          "detail": "24h 买卖笔数 4476/2898，失衡度 +0.214。"
-        },
-        {
-          "key": "turnover",
-          "label": "成交/流动性",
-          "score": 0.146,
-          "pts": 1.5,
-          "detail": "24h 成交额 606255 美元、流动性 843919 美元，换手 0.72x(甜区 2~15x,过高按赌场池衰减)。"
+          "detail": "24h 成交额 1514109 美元、流动性 294871 美元，换手 5.13x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1247,154 +1145,145 @@
     {
       "target": "JOB",
       "type": "onchain_spot",
-      "conviction": 9,
+      "conviction": 4,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
         {
-          "layer": "chain",
-          "reason": "SOL 链上资金净流入",
-          "pts": 0.078
-        },
-        {
           "layer": "链活动热度",
           "reason": "SOL 协议收入动量升温",
-          "pts": 0.042
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
+          "pts": 0.044
         }
       ],
-      "headwindLayers": [],
+      "headwindLayers": [
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
       "riskFlags": [
         "流动性薄(<$30万)，出场滑点风险"
       ],
-      "rationale": "仓位档:空仓 · 顺风:chain/链活动热度/dexCex · 风险:1 项",
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex · 风险:1 项",
       "chainTag": "solana",
       "metrics": {
-        "priceUsd": 0.0019736455803052925,
-        "px5mPct": 0.722,
-        "px1hPct": -4.227,
-        "px6hPct": -5.121,
-        "px24hPct": -23.126,
-        "vol6hUsd": 238744.399843857,
-        "vol24hUsd": 1112739.6688093,
-        "liqUsd": 160189.1684,
-        "buys24h": 10486,
-        "sells24h": 7839,
-        "fdvUsd": 1922968.14368995,
-        "marketCapUsd": 1922996.63128206,
+        "priceUsd": 0.0019155967144659648,
+        "px5mPct": 2.277,
+        "px1hPct": -2.288,
+        "px6hPct": -6.651,
+        "px24hPct": -17.989,
+        "vol6hUsd": 247806.146583369,
+        "vol24hUsd": 1070715.14771851,
+        "liqUsd": 158123.401,
+        "buys24h": 9941,
+        "sells24h": 8304,
+        "fdvUsd": 1863421.78858772,
+        "marketCapUsd": 1863449.39403714,
         "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": 7.9,
-          "pts": 7.9,
-          "detail": "层信号 rawT=0.12、rawH=0，宏观系数 1.1，按 60% 计入。"
+          "score": 2.5,
+          "pts": 2.5,
+          "detail": "层信号 rawT=0.044、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": -0.603,
-          "pts": -12.1,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-23.13%、px6hPct=-5.12%、px1hPct=-4.23%，合成 -13.94%。"
+          "score": -0.517,
+          "pts": -10.3,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-17.99%、px6hPct=-6.65%、px1hPct=-2.29%，合成 -11.45%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": 0.289,
-          "pts": 2.9,
-          "detail": "24h 买卖笔数 10486/7839，失衡度 +0.144。"
+          "score": 0.179,
+          "pts": 1.8,
+          "detail": "24h 买卖笔数 9941/8304，失衡度 +0.09。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
           "score": 1,
           "pts": 10,
-          "detail": "24h 成交额 1112740 美元、流动性 160189 美元，换手 6.95x(甜区 2~15x,过高按赌场池衰减)。"
+          "detail": "24h 成交额 1070715 美元、流动性 158123 美元，换手 6.77x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
     },
     {
-      "target": "NVDAC",
+      "target": "CLAUDIA",
       "type": "onchain_spot",
       "conviction": 5,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
         {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
+          "layer": "链活动热度",
+          "reason": "SOL 协议收入动量升温",
+          "pts": 0.044
         }
       ],
       "headwindLayers": [
         {
-          "layer": "chain",
-          "reason": "Base 链上资金净流出",
-          "pts": 0.06
-        },
-        {
-          "layer": "链活动热度",
-          "reason": "Base 协议收入动量降温",
-          "pts": 0.027
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
         }
       ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度",
-      "chainTag": "base",
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex",
+      "chainTag": "solana",
       "metrics": {
-        "priceUsd": 127.59642029443,
-        "px5mPct": -0.016,
-        "px1hPct": 0.015,
-        "px6hPct": 0.096,
-        "px24hPct": 0.04,
-        "vol6hUsd": 3618688.9350883,
-        "vol24hUsd": 22713782.2892341,
-        "liqUsd": 4471254.9706,
-        "buys24h": 9028,
-        "sells24h": 8038,
-        "fdvUsd": 13795432.742882,
-        "marketCapUsd": 13795444.8866566,
-        "ca": "0xb20000000000000000000078ee7ce2fe4908108c",
+        "priceUsd": 0.011976008542825241,
+        "px5mPct": -0.061,
+        "px1hPct": 0.644,
+        "px6hPct": -5.159,
+        "px24hPct": -0.528,
+        "vol6hUsd": 136091.349185719,
+        "vol24hUsd": 552632.081710829,
+        "liqUsd": 506600.3836,
+        "buys24h": 2588,
+        "sells24h": 2609,
+        "fdvUsd": 11331829.8900435,
+        "marketCapUsd": 11331829.8900435,
+        "ca": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": -5.7,
-          "pts": -5.7,
-          "detail": "层信号 rawT=0、rawH=0.087，宏观系数 1.1，按 60% 计入。"
+          "score": 2.5,
+          "pts": 2.5,
+          "detail": "层信号 rawT=0.044、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.003,
-          "pts": 0.1,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+0.04%、px6hPct=+0.1%、px1hPct=+0.02%，合成 +0.05%。"
+          "score": -0.084,
+          "pts": -1.7,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-0.53%、px6hPct=-5.16%、px1hPct=+0.64%，合成 -1.68%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": 0.116,
-          "pts": 1.2,
-          "detail": "24h 买卖笔数 9028/8038，失衡度 +0.058。"
+          "score": -0.008,
+          "pts": -0.1,
+          "detail": "24h 买卖笔数 2588/2609，失衡度 -0.004。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
-          "score": 1,
-          "pts": 10,
-          "detail": "24h 成交额 22713782 美元、流动性 4471255 美元，换手 5.08x(甜区 2~15x,过高按赌场池衰减)。"
+          "score": 0.394,
+          "pts": 3.9,
+          "detail": "24h 成交额 552632 美元、流动性 506600 美元，换手 1.09x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1402,76 +1291,141 @@
     {
       "target": "XDP",
       "type": "onchain_spot",
-      "conviction": 0,
+      "conviction": 11,
       "tier": "flat",
       "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
+      "tailwindLayers": [],
       "headwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "Base 链上资金净流出",
-          "pts": 0.06
-        },
         {
           "layer": "链活动热度",
           "reason": "Base 协议收入动量降温",
-          "pts": 0.027
+          "pts": 0.01
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
         }
       ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度",
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex",
       "chainTag": "base",
       "metrics": {
-        "priceUsd": 0.00945648977086674,
-        "px5mPct": -0.696,
-        "px1hPct": -0.42,
-        "px6hPct": -2.128,
-        "px24hPct": -10.876,
-        "vol6hUsd": 704329.40431042,
-        "vol24hUsd": 3555800.82475803,
-        "liqUsd": 577971.758,
-        "buys24h": 25904,
-        "sells24h": 26306,
-        "fdvUsd": 94564897.6229416,
-        "marketCapUsd": 9456489.771,
+        "priceUsd": 0.01003415815602,
+        "px5mPct": 0.02,
+        "px1hPct": -4.089,
+        "px6hPct": 1.696,
+        "px24hPct": 4.744,
+        "vol6hUsd": 5839363.99003935,
+        "vol24hUsd": 8442129.69001415,
+        "liqUsd": 600813.1929,
+        "buys24h": 46781,
+        "sells24h": 47338,
+        "fdvUsd": 100321846.507642,
+        "marketCapUsd": 10032184.66,
         "ca": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": -5.7,
-          "pts": -5.7,
-          "detail": "层信号 rawT=0、rawH=0.087，宏观系数 1.1，按 60% 计入。"
+          "score": -1,
+          "pts": -1,
+          "detail": "层信号 rawT=0、rawH=0.016，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": -0.299,
-          "pts": -6,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-10.88%、px6hPct=-2.13%、px1hPct=-0.42%，合成 -6.16%。"
+          "score": 0.103,
+          "pts": 2.1,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+4.74%、px6hPct=+1.7%、px1hPct=-4.09%，合成 +2.06%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": -0.015,
-          "pts": -0.2,
-          "detail": "24h 买卖笔数 25904/26306，失衡度 -0.008。"
+          "score": -0.012,
+          "pts": -0.1,
+          "detail": "24h 买卖笔数 46781/47338，失衡度 -0.006。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
           "score": 1,
           "pts": 10,
-          "detail": "24h 成交额 3555801 美元、流动性 577972 美元，换手 6.15x(甜区 2~15x,过高按赌场池衰减)。"
+          "detail": "24h 成交额 8442130 美元、流动性 600813 美元，换手 14.05x(甜区 2~15x,过高按赌场池衰减)。"
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "target": "NVDAC",
+      "type": "onchain_spot",
+      "conviction": 10,
+      "tier": "flat",
+      "tierLabel": "空仓",
+      "tailwindLayers": [],
+      "headwindLayers": [
+        {
+          "layer": "链活动热度",
+          "reason": "Base 协议收入动量降温",
+          "pts": 0.01
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
+      "riskFlags": [],
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex",
+      "chainTag": "base",
+      "metrics": {
+        "priceUsd": 128.489338944353,
+        "px5mPct": 0.087,
+        "px1hPct": 0.266,
+        "px6hPct": 0.436,
+        "px24hPct": 1.15,
+        "vol6hUsd": 4935472.0423293,
+        "vol24hUsd": 19999096.529322,
+        "liqUsd": 4471632.4219,
+        "buys24h": 4384,
+        "sells24h": 4062,
+        "fdvUsd": 13867484.324622,
+        "marketCapUsd": 13867496.5318217,
+        "ca": "0xb20000000000000000000078ee7ce2fe4908108c",
+        "source": "geckoterminal",
+        "at": "2026-12-13T09:38:36.312Z"
+      },
+      "factors": [
+        {
+          "key": "layers",
+          "label": "五层信号",
+          "score": -1,
+          "pts": -1,
+          "detail": "层信号 rawT=0、rawH=0.016，宏观系数 1.1，按 60% 计入。"
+        },
+        {
+          "key": "momentum",
+          "label": "标的动量",
+          "score": 0.038,
+          "pts": 0.8,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+1.15%、px6hPct=+0.44%、px1hPct=+0.27%，合成 +0.76%。"
+        },
+        {
+          "key": "flow",
+          "label": "买卖失衡",
+          "score": 0.076,
+          "pts": 0.8,
+          "detail": "24h 买卖笔数 4384/4062，失衡度 +0.038。"
+        },
+        {
+          "key": "turnover",
+          "label": "成交/流动性",
+          "score": 1,
+          "pts": 10,
+          "detail": "24h 成交额 19999097 美元、流动性 4471632 美元，换手 4.47x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1479,155 +1433,70 @@
     {
       "target": "AERO",
       "type": "onchain_spot",
-      "conviction": 3,
+      "conviction": 9,
       "tier": "flat",
       "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
+      "tailwindLayers": [],
       "headwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "Base 链上资金净流出",
-          "pts": 0.06
-        },
         {
           "layer": "链活动热度",
           "reason": "Base 协议收入动量降温",
-          "pts": 0.027
+          "pts": 0.01
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
         }
       ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度",
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex",
       "chainTag": "base",
       "metrics": {
-        "priceUsd": 0.340932087723735,
-        "px5mPct": -0.124,
-        "px1hPct": -0.277,
-        "px6hPct": 0.42,
-        "px24hPct": 3.311,
-        "vol6hUsd": 1557379.46484884,
-        "vol24hUsd": 5344341.49907809,
-        "liqUsd": 730480.0952,
-        "buys24h": 6741,
-        "sells24h": 9072,
-        "fdvUsd": 739705012.926205,
-        "marketCapUsd": 271925323.438053,
+        "priceUsd": 0.344780247546736,
+        "px5mPct": 0.099,
+        "px1hPct": 1.003,
+        "px6hPct": -0.512,
+        "px24hPct": 3.946,
+        "vol6hUsd": 1350071.53014173,
+        "vol24hUsd": 5776804.84047256,
+        "liqUsd": 735940.6062,
+        "buys24h": 7653,
+        "sells24h": 9780,
+        "fdvUsd": 747987194.414793,
+        "marketCapUsd": 274920704.916567,
         "ca": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": -5.7,
-          "pts": -5.7,
-          "detail": "层信号 rawT=0、rawH=0.087，宏观系数 1.1，按 60% 计入。"
+          "score": -1,
+          "pts": -1,
+          "detail": "层信号 rawT=0、rawH=0.016，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.086,
-          "pts": 1.7,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+3.31%、px6hPct=+0.42%、px1hPct=-0.28%，合成 +1.73%。"
+          "score": 0.101,
+          "pts": 2,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+3.95%、px6hPct=-0.51%、px1hPct=+1%，合成 +2.02%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": -0.295,
-          "pts": -2.9,
-          "detail": "24h 买卖笔数 6741/9072，失衡度 -0.147。"
+          "score": -0.244,
+          "pts": -2.4,
+          "detail": "24h 买卖笔数 7653/9780，失衡度 -0.122。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
           "score": 1,
           "pts": 10,
-          "detail": "24h 成交额 5344341 美元、流动性 730480 美元，换手 7.32x(甜区 2~15x,过高按赌场池衰减)。"
-        }
-      ],
-      "dataQuality": "ok"
-    },
-    {
-      "target": "FINE",
-      "type": "onchain_spot",
-      "conviction": 33,
-      "tier": "flat",
-      "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
-      "headwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "ETH 主网 链上资金净流出",
-          "pts": 0.015
-        },
-        {
-          "layer": "链活动热度",
-          "reason": "ETH 主网 协议收入动量降温",
-          "pts": 0.027
-        }
-      ],
-      "riskFlags": [
-        "流动性薄(<$30万)，出场滑点风险"
-      ],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度 · 风险:1 项",
-      "chainTag": "ethereum",
-      "metrics": {
-        "priceUsd": 0.0126132398799487,
-        "px5mPct": 0.129,
-        "px1hPct": 3.336,
-        "px6hPct": 17.336,
-        "px24hPct": 356.462,
-        "vol6hUsd": 717315.638266219,
-        "vol24hUsd": 3554974.60697545,
-        "liqUsd": 266732.3315,
-        "buys24h": 4078,
-        "sells24h": 1292,
-        "fdvUsd": 12421373.3,
-        "marketCapUsd": null,
-        "ca": "0x45d46757185e26fb244253cb913f16f57f7565d3",
-        "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
-      },
-      "factors": [
-        {
-          "key": "layers",
-          "label": "五层信号",
-          "score": -2.8,
-          "pts": -2.8,
-          "detail": "层信号 rawT=0、rawH=0.042，宏观系数 1.1，按 60% 计入。"
-        },
-        {
-          "key": "momentum",
-          "label": "标的动量",
-          "score": 0.779,
-          "pts": 15.6,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+356.46%、px6hPct=+17.34%、px1hPct=+3.34%，合成 +20.87%。"
-        },
-        {
-          "key": "flow",
-          "label": "买卖失衡",
-          "score": 1,
-          "pts": 10,
-          "detail": "24h 买卖笔数 4078/1292，失衡度 +0.519。"
-        },
-        {
-          "key": "turnover",
-          "label": "成交/流动性",
-          "score": 1,
-          "pts": 10,
-          "detail": "24h 成交额 3554975 美元、流动性 266732 美元，换手 13.33x(甜区 2~15x,过高按赌场池衰减)。"
+          "detail": "24h 成交额 5776805 美元、流动性 735941 美元，换手 7.85x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1635,78 +1504,145 @@
     {
       "target": "BUNKER",
       "type": "onchain_spot",
-      "conviction": 29,
+      "conviction": 26,
       "tier": "flat",
       "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
+      "tailwindLayers": [],
       "headwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "ETH 主网 链上资金净流出",
-          "pts": 0.015
-        },
         {
           "layer": "链活动热度",
           "reason": "ETH 主网 协议收入动量降温",
           "pts": 0.027
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
         }
       ],
       "riskFlags": [
         "流动性薄(<$30万)，出场滑点风险"
       ],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度 · 风险:1 项",
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex · 风险:1 项",
       "chainTag": "ethereum",
       "metrics": {
-        "priceUsd": 0.00600948343052636,
-        "px5mPct": -1.306,
-        "px1hPct": 32.358,
-        "px6hPct": 33.903,
-        "px24hPct": 49.677,
-        "vol6hUsd": 559355.617128483,
-        "vol24hUsd": 2367130.76804795,
-        "liqUsd": 160517.3116,
-        "buys24h": 1098,
-        "sells24h": 723,
-        "fdvUsd": 6138177.27326295,
+        "priceUsd": 0.00849004903494779,
+        "px5mPct": 3.141,
+        "px1hPct": -7.909,
+        "px6hPct": 5.317,
+        "px24hPct": 78.904,
+        "vol6hUsd": 728139.804543665,
+        "vol24hUsd": 2486837.92402783,
+        "liqUsd": 193554.306,
+        "buys24h": 1117,
+        "sells24h": 636,
+        "fdvUsd": 8486384.19402008,
         "marketCapUsd": null,
         "ca": "0xb903ac8066e2497000c8bc042fc312a80dafa41f",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": -2.8,
-          "pts": -2.8,
-          "detail": "层信号 rawT=0、rawH=0.042，宏观系数 1.1，按 60% 计入。"
+          "score": -2.2,
+          "pts": -2.2,
+          "detail": "层信号 rawT=0、rawH=0.033，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.905,
-          "pts": 18.1,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+49.68%、px6hPct=+33.9%、px1hPct=+32.36%，合成 +30%。"
+          "score": 0.636,
+          "pts": 12.7,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+78.9%、px6hPct=+5.32%、px1hPct=-7.91%，合成 +15.01%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": 0.412,
-          "pts": 4.1,
-          "detail": "24h 买卖笔数 1098/723，失衡度 +0.206。"
+          "score": 0.549,
+          "pts": 5.5,
+          "detail": "24h 买卖笔数 1117/636，失衡度 +0.274。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
           "score": 1,
           "pts": 10,
-          "detail": "24h 成交额 2367131 美元、流动性 160517 美元，换手 14.75x(甜区 2~15x,过高按赌场池衰减)。"
+          "detail": "24h 成交额 2486838 美元、流动性 193554 美元，换手 12.85x(甜区 2~15x,过高按赌场池衰减)。"
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "target": "CALYPSO",
+      "type": "onchain_spot",
+      "conviction": 34,
+      "tier": "flat",
+      "tierLabel": "空仓",
+      "tailwindLayers": [],
+      "headwindLayers": [
+        {
+          "layer": "链活动热度",
+          "reason": "ETH 主网 协议收入动量降温",
+          "pts": 0.027
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
+      "riskFlags": [
+        "流动性薄(<$30万)，出场滑点风险"
+      ],
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex · 风险:1 项",
+      "chainTag": "ethereum",
+      "metrics": {
+        "priceUsd": 0.0127109793443788,
+        "px5mPct": 6.541,
+        "px1hPct": -2.613,
+        "px6hPct": 490.177,
+        "px24hPct": 764636.745,
+        "vol6hUsd": 977227.661533115,
+        "vol24hUsd": 1725589.49107173,
+        "liqUsd": 271089.2243,
+        "buys24h": 2158,
+        "sells24h": 702,
+        "fdvUsd": 12813162.4174139,
+        "marketCapUsd": null,
+        "ca": "0x4ed45cd4dfe06617979a7ae762b03f890bbcbae1",
+        "source": "geckoterminal",
+        "at": "2026-12-13T09:38:36.312Z"
+      },
+      "factors": [
+        {
+          "key": "layers",
+          "label": "五层信号",
+          "score": -2.2,
+          "pts": -2.2,
+          "detail": "层信号 rawT=0、rawH=0.033，宏观系数 1.1，按 60% 计入。"
+        },
+        {
+          "key": "momentum",
+          "label": "标的动量",
+          "score": 0.826,
+          "pts": 16.5,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+764636.75%、px6hPct=+490.18%、px1hPct=-2.61%，合成 +23.48%。"
+        },
+        {
+          "key": "flow",
+          "label": "买卖失衡",
+          "score": 1,
+          "pts": 10,
+          "detail": "24h 买卖笔数 2158/702，失衡度 +0.509。"
+        },
+        {
+          "key": "turnover",
+          "label": "成交/流动性",
+          "score": 1,
+          "pts": 10,
+          "detail": "24h 成交额 1725589 美元、流动性 271089 美元，换手 6.37x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1714,84 +1650,78 @@
     {
       "target": "MOG",
       "type": "onchain_spot",
-      "conviction": 0,
+      "conviction": 14,
       "tier": "flat",
       "tierLabel": "空仓",
-      "tailwindLayers": [
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
-        }
-      ],
+      "tailwindLayers": [],
       "headwindLayers": [
-        {
-          "layer": "chain",
-          "reason": "ETH 主网 链上资金净流出",
-          "pts": 0.015
-        },
         {
           "layer": "链活动热度",
           "reason": "ETH 主网 协议收入动量降温",
           "pts": 0.027
+        },
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
         }
       ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:dexCex · 逆风:chain/链活动热度",
+      "rationale": "仓位档:空仓 · 逆风:链活动热度/dexCex",
       "chainTag": "ethereum",
       "metrics": {
-        "priceUsd": 4.42374798564578e-8,
-        "px5mPct": -0.514,
-        "px1hPct": -1.679,
-        "px6hPct": 0.907,
-        "px24hPct": -21.533,
-        "vol6hUsd": 366545.455059513,
-        "vol24hUsd": 1594730.83651531,
-        "liqUsd": 2688404.7358,
-        "buys24h": 1404,
-        "sells24h": 1003,
-        "fdvUsd": 15955505.0923194,
-        "marketCapUsd": 17288808.3253637,
+        "priceUsd": 5.46350366164911e-8,
+        "px5mPct": 0.484,
+        "px1hPct": -5.832,
+        "px6hPct": 10.294,
+        "px24hPct": 23.237,
+        "vol6hUsd": 1843641.14725684,
+        "vol24hUsd": 2885226.83339956,
+        "liqUsd": 3005420.5334,
+        "buys24h": 1587,
+        "sells24h": 1436,
+        "fdvUsd": 19692765.9693162,
+        "marketCapUsd": 21338369.0625779,
         "ca": "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": -2.8,
-          "pts": -2.8,
-          "detail": "层信号 rawT=0、rawH=0.042，宏观系数 1.1，按 60% 计入。"
+          "score": -2.2,
+          "pts": -2.2,
+          "detail": "层信号 rawT=0、rawH=0.033，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": -0.494,
-          "pts": -9.9,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-21.53%、px6hPct=+0.91%、px1hPct=-1.68%，合成 -10.83%。"
+          "score": 0.59,
+          "pts": 11.8,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+23.24%、px6hPct=+10.29%、px1hPct=-5.83%，合成 +13.54%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": 0.333,
-          "pts": 3.3,
-          "detail": "24h 买卖笔数 1404/1003，失衡度 +0.167。"
+          "score": 0.1,
+          "pts": 1,
+          "detail": "24h 买卖笔数 1587/1436，失衡度 +0.05。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
-          "score": 0.062,
-          "pts": 0.6,
-          "detail": "24h 成交额 1594731 美元、流动性 2688405 美元，换手 0.59x(甜区 2~15x,过高按赌场池衰减)。"
+          "score": 0.307,
+          "pts": 3.1,
+          "detail": "24h 成交额 2885227 美元、流动性 3005421 美元，换手 0.96x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
     },
     {
-      "target": "EVAA",
+      "target": "BTW",
       "type": "onchain_spot",
-      "conviction": 13,
+      "conviction": 15,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
@@ -1799,65 +1729,65 @@
           "layer": "链活动热度",
           "reason": "BSC 协议收入动量升温",
           "pts": 0.013
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
         }
       ],
-      "headwindLayers": [],
-      "riskFlags": [
-        "流动性薄(<$30万)，出场滑点风险",
-        "极端换手(>25x,赌场池形态)，反转与滑点风险"
+      "headwindLayers": [
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
       ],
-      "rationale": "仓位档:空仓 · 顺风:链活动热度/dexCex · 风险:2 项",
+      "riskFlags": [
+        "流动性薄(<$30万)，出场滑点风险"
+      ],
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex · 风险:1 项",
       "chainTag": "bsc",
       "metrics": {
-        "priceUsd": 0.754695708697158,
-        "px5mPct": 0.861,
-        "px1hPct": 4.719,
-        "px6hPct": 10.095,
-        "px24hPct": 19.601,
-        "vol6hUsd": 556258.353650546,
-        "vol24hUsd": 5544604.66382004,
-        "liqUsd": 157455.2081,
-        "buys24h": 62729,
-        "sells24h": 72339,
-        "fdvUsd": 22641066.7722766,
-        "marketCapUsd": 13474707.8990794,
-        "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
+        "priceUsd": 4.29733801823229,
+        "px5mPct": -0.691,
+        "px1hPct": -0.181,
+        "px6hPct": 0.044,
+        "px24hPct": 8.867,
+        "vol6hUsd": 667183.346576392,
+        "vol24hUsd": 2190892.39942083,
+        "liqUsd": 242163.3325,
+        "buys24h": 9241,
+        "sells24h": 9473,
+        "fdvUsd": 42981588168.6656,
+        "marketCapUsd": 3087155720.76633,
+        "ca": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": 0.9,
-          "pts": 0.9,
-          "detail": "层信号 rawT=0.013、rawH=0，宏观系数 1.1，按 60% 计入。"
+          "score": 0.4,
+          "pts": 0.4,
+          "detail": "层信号 rawT=0.013、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.597,
-          "pts": 11.9,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+19.6%、px6hPct=+10.1%、px1hPct=+4.72%，合成 +13.77%。"
+          "score": 0.217,
+          "pts": 4.3,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+8.87%、px6hPct=+0.04%、px1hPct=-0.18%，合成 +4.41%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": -0.142,
-          "pts": -1.4,
-          "detail": "24h 买卖笔数 62729/72339，失衡度 -0.071。"
+          "score": -0.025,
+          "pts": -0.2,
+          "detail": "24h 买卖笔数 9241/9473，失衡度 -0.012。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
-          "score": 0.191,
-          "pts": 1.9,
-          "detail": "24h 成交额 5544605 美元、流动性 157455 美元，换手 35.21x(甜区 2~15x,过高按赌场池衰减)。"
+          "score": 1,
+          "pts": 10,
+          "detail": "24h 成交额 2190892 美元、流动性 242163 美元，换手 9.05x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -1865,7 +1795,7 @@
     {
       "target": "$BANANA",
       "type": "onchain_spot",
-      "conviction": 5,
+      "conviction": 0,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
@@ -1873,70 +1803,71 @@
           "layer": "链活动热度",
           "reason": "BSC 协议收入动量升温",
           "pts": 0.013
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
         }
       ],
-      "headwindLayers": [],
+      "headwindLayers": [
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:链活动热度/dexCex",
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex",
       "chainTag": "bsc",
       "metrics": {
-        "priceUsd": 0.00558286821574415,
-        "px5mPct": -0.041,
-        "px1hPct": 0.359,
-        "px6hPct": 0.517,
-        "px24hPct": 7.904,
-        "vol6hUsd": 424624.364165603,
-        "vol24hUsd": 1513962.34077723,
-        "liqUsd": 2765506.7261,
-        "buys24h": 4734,
-        "sells24h": 5085,
-        "fdvUsd": 55466112.844138,
-        "marketCapUsd": 55776586.38,
+        "priceUsd": 0.00534071480234767,
+        "px5mPct": -0.118,
+        "px1hPct": -1.361,
+        "px6hPct": -5.292,
+        "px24hPct": -1.754,
+        "vol6hUsd": 361192.382641667,
+        "vol24hUsd": 1524570.84307727,
+        "liqUsd": 2715215.0281,
+        "buys24h": 4685,
+        "sells24h": 5271,
+        "fdvUsd": 53109752.017523,
+        "marketCapUsd": 53407035.74,
         "ca": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": 0.9,
-          "pts": 0.9,
-          "detail": "层信号 rawT=0.013、rawH=0，宏观系数 1.1，按 60% 计入。"
+          "score": 0.4,
+          "pts": 0.4,
+          "detail": "层信号 rawT=0.013、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.206,
-          "pts": 4.1,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+7.9%、px6hPct=+0.52%、px1hPct=+0.36%，合成 +4.18%。"
+          "score": -0.136,
+          "pts": -2.7,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-1.75%、px6hPct=-5.29%、px1hPct=-1.36%，合成 -2.74%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": -0.071,
-          "pts": -0.7,
-          "detail": "24h 买卖笔数 4734/5085，失衡度 -0.036。"
+          "score": -0.118,
+          "pts": -1.2,
+          "detail": "24h 买卖笔数 4685/5271，失衡度 -0.059。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
-          "score": 0.032,
-          "pts": 0.3,
-          "detail": "24h 成交额 1513962 美元、流动性 2765507 美元，换手 0.55x(甜区 2~15x,过高按赌场池衰减)。"
+          "score": 0.041,
+          "pts": 0.4,
+          "detail": "24h 成交额 1524571 美元、流动性 2715215 美元，换手 0.56x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
     },
     {
-      "target": "RIVER",
+      "target": "AT",
       "type": "onchain_spot",
-      "conviction": 20,
+      "conviction": 0,
       "tier": "flat",
       "tierLabel": "空仓",
       "tailwindLayers": [
@@ -1944,62 +1875,63 @@
           "layer": "链活动热度",
           "reason": "BSC 协议收入动量升温",
           "pts": 0.013
-        },
-        {
-          "layer": "dexCex",
-          "reason": "资金回流链上现货",
-          "pts": 0
         }
       ],
-      "headwindLayers": [],
+      "headwindLayers": [
+        {
+          "layer": "dexCex",
+          "reason": "资金偏向 CEX 合约,现货承接弱",
+          "pts": 0.006
+        }
+      ],
       "riskFlags": [],
-      "rationale": "仓位档:空仓 · 顺风:链活动热度/dexCex",
+      "rationale": "仓位档:空仓 · 顺风:链活动热度 · 逆风:dexCex",
       "chainTag": "bsc",
       "metrics": {
-        "priceUsd": 1.11851129163346,
-        "px5mPct": 1.196,
-        "px1hPct": 3.501,
-        "px6hPct": 2.01,
-        "px24hPct": 19.951,
-        "vol6hUsd": 803337.099744631,
-        "vol24hUsd": 7059950.41818416,
-        "liqUsd": 627998.664,
-        "buys24h": 62917,
-        "sells24h": 68741,
-        "fdvUsd": 50604258.3218052,
-        "marketCapUsd": 46150917.2700386,
-        "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+        "priceUsd": 0.0680230995728913,
+        "px5mPct": -0.784,
+        "px1hPct": -13.428,
+        "px6hPct": -54.924,
+        "px24hPct": -54.456,
+        "vol6hUsd": 8521092.40955023,
+        "vol24hUsd": 16485106.6725124,
+        "liqUsd": 883321.1748,
+        "buys24h": 40406,
+        "sells24h": 43603,
+        "fdvUsd": 67961597.2899765,
+        "marketCapUsd": 21521172.7017053,
+        "ca": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
         "source": "geckoterminal",
-        "at": "2026-12-12T22:03:09.931Z"
+        "at": "2026-12-13T09:38:36.312Z"
       },
       "factors": [
         {
           "key": "layers",
           "label": "五层信号",
-          "score": 0.9,
-          "pts": 0.9,
-          "detail": "层信号 rawT=0.013、rawH=0，宏观系数 1.1，按 60% 计入。"
+          "score": 0.4,
+          "pts": 0.4,
+          "detail": "层信号 rawT=0.013、rawH=0.006，宏观系数 1.1，按 60% 计入。"
         },
         {
           "key": "momentum",
           "label": "标的动量",
-          "score": 0.511,
-          "pts": 10.2,
-          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=+19.95%、px6hPct=+2.01%、px1hPct=+3.5%，合成 +11.28%。"
+          "score": -0.981,
+          "pts": -19.6,
+          "detail": "标的动量按可用周期重归一计算(正向单窗截 +30% 去追高)，px24hPct=-54.46%、px6hPct=-54.92%、px1hPct=-13.43%，合成 -46.39%。"
         },
         {
           "key": "flow",
           "label": "买卖失衡",
-          "score": -0.088,
-          "pts": -0.9,
-          "detail": "24h 买卖笔数 62917/68741，失衡度 -0.044。"
+          "score": -0.076,
+          "pts": -0.8,
+          "detail": "24h 买卖笔数 40406/43603，失衡度 -0.038。"
         },
         {
           "key": "turnover",
           "label": "成交/流动性",
-          "score": 1,
-          "pts": 10,
-          "detail": "24h 成交额 7059950 美元、流动性 627999 美元，换手 11.24x(甜区 2~15x,过高按赌场池衰减)。"
+          "score": 0.853,
+          "pts": 8.5,
+          "detail": "24h 成交额 16485107 美元、流动性 883321 美元，换手 18.66x(甜区 2~15x,过高按赌场池衰减)。"
         }
       ],
       "dataQuality": "ok"
@@ -2014,54 +1946,54 @@
         "chain": "solana",
         "label": "SOL",
         "dataQuality": "ok",
-        "totalRevenue24h": 5277787,
+        "totalRevenue24h": 4793313,
         "topApps": [
           {
             "protocol": "Hylo Protocol",
             "revenue24h": 2680485,
-            "revenue7d": 2709856,
-            "share": 50.8,
-            "momentum": 5.924,
+            "revenue7d": 2700139,
+            "share": 55.9,
+            "momentum": 5.949,
             "direction": "heating"
           },
           {
             "protocol": "pump.fun",
-            "revenue24h": 795681,
-            "revenue7d": 5416522,
-            "share": 15.1,
-            "momentum": 0.028,
+            "revenue24h": 784074,
+            "revenue7d": 5542035,
+            "share": 16.4,
+            "momentum": -0.01,
             "direction": "flat"
           },
           {
             "protocol": "PumpSwap",
-            "revenue24h": 194684,
-            "revenue7d": 1221637,
-            "share": 3.7,
-            "momentum": 0.116,
+            "revenue24h": 203325,
+            "revenue7d": 1257660,
+            "share": 4.2,
+            "momentum": 0.132,
             "direction": "heating"
           },
           {
             "protocol": "Axiom",
             "revenue24h": 180330,
-            "revenue7d": 1056543,
-            "share": 3.4,
-            "momentum": 0.195,
+            "revenue7d": 911713,
+            "share": 3.8,
+            "momentum": 0.385,
             "direction": "heating"
           },
           {
-            "protocol": "Collector Crypt",
-            "revenue24h": 148682,
-            "revenue7d": 1366556,
-            "share": 2.8,
-            "momentum": -0.238,
-            "direction": "cooling"
+            "protocol": "fomo Wallet",
+            "revenue24h": 111511,
+            "revenue7d": 577713,
+            "share": 2.3,
+            "momentum": 0.351,
+            "direction": "heating"
           }
         ],
         "chainHeat": true,
         "dominantApp": {
           "protocol": "Hylo Protocol",
           "revenue24h": 2680485,
-          "share": 50.8
+          "share": 55.9
         },
         "singleAppSpike": false
       },
@@ -2069,54 +2001,54 @@
         "chain": "base",
         "label": "Base",
         "dataQuality": "ok",
-        "totalRevenue24h": 469580,
+        "totalRevenue24h": 455889,
         "topApps": [
           {
+            "protocol": "Collector Crypt",
+            "revenue24h": 127937,
+            "revenue7d": 710405,
+            "share": 28.1,
+            "momentum": 0.261,
+            "direction": "heating"
+          },
+          {
             "protocol": "Aero Slipstream",
-            "revenue24h": 99003,
-            "revenue7d": 1313849,
-            "share": 21.1,
-            "momentum": -0.473,
+            "revenue24h": 99073,
+            "revenue7d": 1137864,
+            "share": 21.7,
+            "momentum": -0.391,
             "direction": "cooling"
           },
           {
-            "protocol": "Collector Crypt",
-            "revenue24h": 93815,
-            "revenue7d": 656917,
-            "share": 20,
-            "momentum": 0,
-            "direction": "flat"
-          },
-          {
             "protocol": "Base",
-            "revenue24h": 79715,
-            "revenue7d": 1481537,
-            "share": 17,
-            "momentum": -0.623,
+            "revenue24h": 44403,
+            "revenue7d": 634717,
+            "share": 9.7,
+            "momentum": -0.51,
             "direction": "cooling"
           },
           {
             "protocol": "Venice",
-            "revenue24h": 33596,
-            "revenue7d": 831477,
-            "share": 7.2,
-            "momentum": -0.717,
+            "revenue24h": 31639,
+            "revenue7d": 838264,
+            "share": 6.9,
+            "momentum": -0.736,
             "direction": "cooling"
           },
           {
-            "protocol": "Steakhouse Financial",
-            "revenue24h": 12983,
-            "revenue7d": 103532,
-            "share": 2.8,
-            "momentum": -0.122,
+            "protocol": "Uniswap V3",
+            "revenue24h": 14566,
+            "revenue7d": 353275,
+            "share": 3.2,
+            "momentum": -0.711,
             "direction": "cooling"
           }
         ],
-        "chainHeat": false,
+        "chainHeat": true,
         "dominantApp": {
-          "protocol": "Aero Slipstream",
-          "revenue24h": 99003,
-          "share": 21.1
+          "protocol": "Collector Crypt",
+          "revenue24h": 127937,
+          "share": 28.1
         },
         "singleAppSpike": false
       },
@@ -2124,54 +2056,54 @@
         "chain": "ethereum",
         "label": "ETH 主网",
         "dataQuality": "ok",
-        "totalRevenue24h": 1272344,
+        "totalRevenue24h": 1223437,
         "topApps": [
           {
             "protocol": "Sky Lending",
-            "revenue24h": 516555,
-            "revenue7d": 3601718,
-            "share": 40.6,
-            "momentum": 0.004,
+            "revenue24h": 517136,
+            "revenue7d": 3600516,
+            "share": 42.3,
+            "momentum": 0.005,
             "direction": "flat"
           },
           {
             "protocol": "Aave V3",
-            "revenue24h": 91530,
-            "revenue7d": 7372040,
-            "share": 7.2,
-            "momentum": -0.913,
+            "revenue24h": 91946,
+            "revenue7d": 3928324,
+            "share": 7.5,
+            "momentum": -0.836,
             "direction": "cooling"
           },
           {
             "protocol": "Lido Liquid Staking",
-            "revenue24h": 58859,
-            "revenue7d": 495157,
-            "share": 4.6,
-            "momentum": -0.168,
-            "direction": "cooling"
+            "revenue24h": 60032,
+            "revenue7d": 428353,
+            "share": 4.9,
+            "momentum": -0.019,
+            "direction": "flat"
           },
           {
-            "protocol": "Binance staked ETH",
-            "revenue24h": 40573,
-            "revenue7d": 267380,
-            "share": 3.2,
-            "momentum": 0.062,
+            "protocol": "MetaMask Wallet",
+            "revenue24h": 44121,
+            "revenue7d": 293956,
+            "share": 3.6,
+            "momentum": 0.051,
             "direction": "heating"
           },
           {
-            "protocol": "Titan Builder",
-            "revenue24h": 31438,
-            "revenue7d": 3383207,
-            "share": 2.5,
-            "momentum": -0.935,
-            "direction": "cooling"
+            "protocol": "Binance staked ETH",
+            "revenue24h": 40157,
+            "revenue7d": 271399,
+            "share": 3.3,
+            "momentum": 0.036,
+            "direction": "flat"
           }
         ],
         "chainHeat": true,
         "dominantApp": {
           "protocol": "Sky Lending",
-          "revenue24h": 516555,
-          "share": 40.6
+          "revenue24h": 517136,
+          "share": 42.3
         },
         "singleAppSpike": false
       },
@@ -2179,54 +2111,54 @@
         "chain": "bsc",
         "label": "BSC",
         "dataQuality": "ok",
-        "totalRevenue24h": 639347,
+        "totalRevenue24h": 645118,
         "topApps": [
           {
             "protocol": "Flap sh",
-            "revenue24h": 146925,
-            "revenue7d": 757404,
-            "share": 23,
-            "momentum": 0.358,
+            "revenue24h": 159286,
+            "revenue7d": 824612,
+            "share": 24.7,
+            "momentum": 0.352,
             "direction": "heating"
           },
           {
             "protocol": "Predict Fun",
-            "revenue24h": 108496,
-            "revenue7d": 698721,
-            "share": 17,
-            "momentum": 0.087,
+            "revenue24h": 107328,
+            "revenue7d": 696165,
+            "share": 16.6,
+            "momentum": 0.079,
             "direction": "heating"
           },
           {
             "protocol": "GMGN",
-            "revenue24h": 64685,
-            "revenue7d": 468489,
-            "share": 10.1,
-            "momentum": -0.033,
-            "direction": "flat"
+            "revenue24h": 64574,
+            "revenue7d": 497904,
+            "share": 10,
+            "momentum": -0.092,
+            "direction": "cooling"
           },
           {
-            "protocol": "PancakeSwap AMM V3",
-            "revenue24h": 51036,
-            "revenue7d": 356427,
-            "share": 8,
-            "momentum": 0.002,
-            "direction": "flat"
+            "protocol": "Ave.ai",
+            "revenue24h": 41834,
+            "revenue7d": 45627,
+            "share": 6.5,
+            "momentum": 5.418,
+            "direction": "heating"
           },
           {
             "protocol": "PancakeSwap AMM",
-            "revenue24h": 46427,
-            "revenue7d": 234658,
-            "share": 7.3,
-            "momentum": 0.385,
+            "revenue24h": 39326,
+            "revenue7d": 243602,
+            "share": 6.1,
+            "momentum": 0.13,
             "direction": "heating"
           }
         ],
         "chainHeat": true,
         "dominantApp": {
           "protocol": "Flap sh",
-          "revenue24h": 146925,
-          "share": 23
+          "revenue24h": 159286,
+          "share": 24.7
         },
         "singleAppSpike": false
       },
@@ -2234,54 +2166,54 @@
         "chain": "robinhood",
         "label": "Robinhood",
         "dataQuality": "ok",
-        "totalRevenue24h": 203672,
+        "totalRevenue24h": 161007,
         "topApps": [
           {
-            "protocol": "Lighter Robinhood Perps",
-            "revenue24h": 21288,
-            "revenue7d": 172085,
-            "share": 10.5,
-            "momentum": -0.134,
+            "protocol": "Aero Slipstream",
+            "revenue24h": 15364,
+            "revenue7d": 149652,
+            "share": 9.5,
+            "momentum": -0.281,
             "direction": "cooling"
+          },
+          {
+            "protocol": "PumpBox",
+            "revenue24h": 14980,
+            "revenue7d": 109313,
+            "share": 9.3,
+            "momentum": -0.041,
+            "direction": "flat"
           },
           {
             "protocol": "Arcus Perps",
-            "revenue24h": 20106,
-            "revenue7d": 228876,
-            "share": 9.9,
-            "momentum": -0.385,
-            "direction": "cooling"
-          },
-          {
-            "protocol": "Aero Slipstream",
-            "revenue24h": 16572,
-            "revenue7d": 156539,
-            "share": 8.1,
-            "momentum": -0.259,
+            "revenue24h": 12320,
+            "revenue7d": 189086,
+            "share": 7.7,
+            "momentum": -0.544,
             "direction": "cooling"
           },
           {
             "protocol": "Robinhood Chain",
-            "revenue24h": 16395,
-            "revenue7d": 143107,
-            "share": 8,
-            "momentum": -0.198,
+            "revenue24h": 11614,
+            "revenue7d": 134818,
+            "share": 7.2,
+            "momentum": -0.397,
             "direction": "cooling"
           },
           {
-            "protocol": "GMGN",
-            "revenue24h": 15147,
-            "revenue7d": 80233,
-            "share": 7.4,
-            "momentum": 0.322,
-            "direction": "heating"
+            "protocol": "Uniswap V3",
+            "revenue24h": 11210,
+            "revenue7d": 118542,
+            "share": 7,
+            "momentum": -0.338,
+            "direction": "cooling"
           }
         ],
-        "chainHeat": true,
+        "chainHeat": false,
         "dominantApp": {
-          "protocol": "Lighter Robinhood Perps",
-          "revenue24h": 21288,
-          "share": 10.5
+          "protocol": "Aero Slipstream",
+          "revenue24h": 15364,
+          "share": 9.5
         },
         "singleAppSpike": false
       }
@@ -2289,14 +2221,14 @@
   },
   "stableTide": {
     "sideChannel": "stableTide",
-    "mcapUsd": 278788072876,
-    "spanHours": 2862.5,
+    "mcapUsd": 279126895418,
+    "spanHours": 2873,
     "points": 720,
     "note": "总量=钱进出 crypto 池子的变化;链间份额=池内轮动。旁路展示,不进五层引擎/conviction(v1)。",
     "direction": "inflow",
-    "delta24hPct": 0.138,
-    "delta7dPct": 1.127,
-    "emaGapPct": 0.229,
+    "delta24hPct": 0.154,
+    "delta7dPct": 1.195,
+    "emaGapPct": 0.228,
     "cusumAlarm": null,
     "dataQuality": "ok"
   },
@@ -2369,7 +2301,7 @@
       {
         "source": "geckoterminal-top-pools",
         "status": "partial",
-        "message": "base: top pools base HTTP 429; ethereum: top pools ethereum HTTP 429; robinhood: unsupported GeckoTerminal chain robinhood"
+        "message": "base: top pools base HTTP 429; robinhood: unsupported GeckoTerminal chain robinhood"
       },
       {
         "source": "defillama-chain-tvl",
